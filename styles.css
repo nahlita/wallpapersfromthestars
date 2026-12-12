@@ -266,3 +266,6 @@ main > h1 {
 .back-to-top:hover {
     color: gray;
 }
+body {
+    margin: 0;
+}
