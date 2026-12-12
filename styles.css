@@ -211,9 +211,15 @@ nav h3 {
         grid-template-columns: 1fr;
     }
 
-    .welcome h1 {
-        font-size: 48px;
-    }
+   .welcome {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
 }
 .welcome-photo {
     width: 80%;
