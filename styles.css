@@ -1,6 +1,12 @@
+
+/* GENERAL WEBSITE STYLE */
+
 body {
     background-color: #EBF6F9;
+    font-family: "Trebuchet MS", sans-serif;
+    margin: 0;
 }
+
 a {
     color: black;
     text-decoration: none;
@@ -10,78 +16,46 @@ img {
     max-width: 100%;
     height: auto;
 }
-nav {
-    width: 200px;
-    padding: 20px;
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: 'Ballet', cursive;
+    font-weight: 400;
 }
 
-nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-nav li {
-    margin-bottom: 20px;
-}
-
-nav a {
-    color: black;
-    text-decoration: none;
-    font-size: 18px;
-}
-
-nav a:hover {
-    color: #EBF6F9;
-}
+/* EDITION PAGE LAYOUT */
 
 .container {
     display: flex;
     gap: 40px;
 }
 
-nav {
-    width: 200px;
-    flex-shrink: 0;
-}
-
-body {
-    font-family: "Trebuchet MS", sans-serif;
-}
-
-h1, h2 {
-    font-family: "<Ballet>", serif;
-}
-
-nav {
-    font-family: Arial, sans-serif;
-}
-
 main {
     flex: 1;
 }
 
+/* NAVIGATION MENU */
 
-/* Navigation menu */
 nav {
     width: 220px;
     flex-shrink: 0;
     padding: 30px 20px;
+    position: sticky;
+    top: 30px;
+    align-self: flex-start;
 }
 
-/* Remove bullet points */
 nav ul {
     list-style: none;
     padding: 0;
     margin: 0;
 }
 
-/* Space between menu items */
 nav li {
     margin-bottom: 12px;
 }
 
-/* Menu links */
 nav a {
     font-family: Arial, sans-serif;
     font-size: 15px;
@@ -92,49 +66,65 @@ nav a {
     transition: color 0.2s ease;
 }
 
-/* When hovering over a link */
 nav a:hover {
-    color:#EBF6F9 ;
-}
-nav {
-    position: sticky;
-    top: 30px;
-    align-self: flex-start;
+    color: gray;
 }
 
-/* Image hover effect */
+nav h3,
+.menu-title {
+    font-family: 'Ballet', cursive;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* EDITION PAGE HEADINGS */
+
+main > h1 {
+    font-family: 'Ballet', cursive;
+    font-size: 52px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 45px;
+}
+
+/* WALLPAPER IMAGES */
+
 section img {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* When the mouse hovers over an image */
 section img:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
-/* Main and section headings */
-h1, h2 {
-    font-family: 'Ballet', cursive;
-    font-weight: 400;
-}
 
-/* Menu heading */
-nav h3 {
-    font-family: 'Ballet', cursive;
-    font-weight: 400;
-    font-size: 32px;
-}
-
-/* HOMEPAGE */
+/* HOMEPAGE WELCOME SECTION */
 
 .welcome {
-    min-height: 75vh;
+    min-height: auto;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 60px 20px;
+    padding: 0 0 30px;
+}
+
+.welcome-photo {
+    width: 100%;
+    height: 55vh;
+    margin-bottom: 45px;
+    overflow: hidden;
+}
+
+.welcome-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
 .welcome h1 {
@@ -163,7 +153,7 @@ nav h3 {
     color: gray;
 }
 
-/* EDITION COLLECTION */
+/* EDITION COLLECTION ON HOMEPAGE */
 
 #editions {
     text-align: center;
@@ -206,49 +196,6 @@ nav h3 {
     color: black;
 }
 
-@media (max-width: 600px) {
-    .edition-grid {
-        grid-template-columns: 1fr;
-    }
-
-  .welcome {
-    min-height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 0 0 30px;
-}
-    
-
-.welcome-photo {
-    width: 100%;
-    max-width: none;
-    height: 55vh;
-    margin-bottom: 45px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-    
-.menu-title {
-    font-family: 'Ballet', cursive;
-    font-size: 30px;
-    font-weight: 400;
-    margin-bottom: 25px;
-    text-align: left;
-}
-/* CENTRED EDITION PAGE HEADINGS */
-
-main > h1 {
-    font-family: 'Ballet', cursive;
-    font-size: 52px;
-    font-weight: 400;
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 45px;
-}
-
 /* BACK TO TOP BUTTON */
 
 .back-to-top {
@@ -266,6 +213,33 @@ main > h1 {
 .back-to-top:hover {
     color: gray;
 }
-body {
-    margin: 0;
+
+/* MOBILE VERSION */
+
+@media (max-width: 600px) {
+    .edition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 48px;
+    }
+
+    .welcome-photo {
+        height: 35vh;
+    }
+
+    .container {
+        gap: 10px;
+    }
+
+    nav {
+        width: 140px;
+        padding: 20px 10px;
+    }
+
+    main > h1 {
+        font-size: 40px;
+    }
 }
+
