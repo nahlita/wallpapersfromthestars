@@ -124,3 +124,94 @@ nav h3 {
     font-weight: 400;
     font-size: 32px;
 }
+
+/* HOMEPAGE */
+
+.welcome {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.welcome h1 {
+    font-family: 'Ballet', cursive;
+    font-size: 64px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.welcome a {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: black;
+    text-decoration: none;
+    margin-top: 35px;
+}
+
+.welcome a:hover {
+    color: gray;
+}
+
+/* EDITION COLLECTION */
+
+#editions {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+#editions h2 {
+    font-family: 'Ballet', cursive;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.edition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.edition {
+    min-height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.35);
+    transition: background-color 0.3s ease;
+}
+
+.edition:hover {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.edition h3 {
+    font-family: 'Ballet', cursive;
+    font-size: 36px;
+    font-weight: 400;
+    color: black;
+}
+
+@media (max-width: 600px) {
+    .edition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 48px;
+    }
+}
