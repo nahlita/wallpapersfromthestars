@@ -94,7 +94,7 @@ nav a {
 
 /* When hovering over a link */
 nav a:hover {
-    color: gray;
+    color:#EBF6F9 ;
 }
 nav {
     position: sticky;
