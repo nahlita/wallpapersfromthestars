@@ -246,3 +246,21 @@ main > h1 {
     margin-top: 20px;
     margin-bottom: 45px;
 }
+
+/* BACK TO TOP BUTTON */
+
+.back-to-top {
+    display: block;
+    width: fit-content;
+    margin: 60px auto 30px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: gray;
+}
