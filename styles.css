@@ -211,24 +211,26 @@ nav h3 {
         grid-template-columns: 1fr;
     }
 
-   .welcome {
+  .welcome {
     min-height: auto;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
     align-items: center;
     text-align: center;
-    padding: 30px 20px;
+    padding: 0 0 30px;
 }
-}
-.welcome-photo {
-    width: 80%;
-    max-width: 950px;
-    height: 250px;
-   margin-bottom: 65px;
-    background-color: rgba(255, 255, 255, 0.25);
-}
+    
 
+.welcome-photo {
+    width: 100%;
+    max-width: none;
+    height: 55vh;
+    margin-bottom: 45px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+    
 .menu-title {
     font-family: 'Ballet', cursive;
     font-size: 30px;
